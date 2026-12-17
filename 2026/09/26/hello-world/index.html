@@ -42,6 +42,9 @@ html, body {
   background: #c99088 !important;
 }
 #wrap {
+  /* 主题默认 height:100% 只跟一屏高，长文章滚动后渐变会在第一屏底部截断出现分界线 */
+  height: auto !important;
+  min-height: 100% !important;
   background:
     radial-gradient(ellipse at 20% 0%, rgba(247, 221, 182, 0.95) 0%, rgba(240, 192, 144, 0.55) 35%, rgba(240, 192, 144, 0) 65%),
     linear-gradient(155deg, #f7ddb6 0%, #f0c090 28%, #dd9a80 52%, #b47c85 76%, #7a5563 100%) !important;
@@ -146,7 +149,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxr037j300056gpf3kz614jl" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxr06p9w0004ewpfds6c5yig" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       

@@ -38,6 +38,9 @@ html, body {
   background: #c99088 !important;
 }
 #wrap {
+  /* 主题默认 height:100% 只跟一屏高，长文章滚动后渐变会在第一屏底部截断出现分界线 */
+  height: auto !important;
+  min-height: 100% !important;
   background:
     radial-gradient(ellipse at 20% 0%, rgba(247, 221, 182, 0.95) 0%, rgba(240, 192, 144, 0.55) 35%, rgba(240, 192, 144, 0) 65%),
     linear-gradient(155deg, #f7ddb6 0%, #f0c090 28%, #dd9a80 52%, #b47c85 76%, #7a5563 100%) !important;
@@ -404,7 +407,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/11/09/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%9F%BA%E7%A1%80%E4%B8%8Eezpop-Writeup/" data-id="cmxr037iw00006gpfdk97bb13" data-title="PHP反序列化漏洞" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/11/09/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%9F%BA%E7%A1%80%E4%B8%8Eezpop-Writeup/" data-id="cmxr06p9s0000ewpf7n2x0ikb" data-title="PHP反序列化漏洞" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -643,7 +646,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/10/14/moectf%E5%A4%8D%E7%9B%98/" data-id="cmxr037iy00016gpffw2n634e" data-title="moectf复盘" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/10/14/moectf%E5%A4%8D%E7%9B%98/" data-id="cmxr06p9u0001ewpfd2k5b43a" data-title="moectf复盘" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -751,7 +754,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/10/13/%E5%85%B3%E4%BA%8E%E5%AF%86%E7%A0%81%E5%AD%A6/" data-id="cmxr037j100046gpf80zg1bq6" data-title="关于密码学" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/10/13/%E5%85%B3%E4%BA%8E%E5%AF%86%E7%A0%81%E5%AD%A6/" data-id="cmxr06p9z0005ewpf6yr7cg44" data-title="关于密码学" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -866,7 +869,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/10/13/%E5%85%B3%E4%BA%8E%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/" data-id="cmxr037j400066gpf81i96mh5" data-title="关于渗透测试" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/10/13/%E5%85%B3%E4%BA%8E%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/" data-id="cmxr06pa40013ewpfegte7bix" data-title="关于渗透测试" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -1018,7 +1021,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/10/12/moectf-ssti-writeup/" data-id="cmxr037j7000r6gpf2p8f9wt7" data-title="" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/10/12/moectf-ssti-writeup/" data-id="cmxr06pa00006ewpfgl1q4ajc" data-title="" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -1119,7 +1122,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/10/11/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/" data-id="cmxr037j500096gpf4adkb7xw" data-title="MoeCTF 2026「熊出没」题解复盘" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/10/11/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/" data-id="cmxr06pa10009ewpf1ap6b6m0" data-title="MoeCTF 2026「熊出没」题解复盘" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
@@ -1172,7 +1175,7 @@ html, body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxr037j300056gpf3kz614jl" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxr06p9w0004ewpfds6c5yig" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
