@@ -37,22 +37,30 @@
 
 <!-- hexo injector head_end start -->
 <style>
-/* 整个页面背景 */
-body {
-  background-image: url("/image/bg.jpg") !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
+/* 全局背景：取自 banner 主色调（暖金 → 蜜桃 → 赭红 → 暗紫）的渐变 */
+html, body {
+  background: #c99088 !important;
 }
-/* 顶部横幅 banner，把原来星空覆盖掉 */
+#wrap {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(247, 221, 182, 0.95) 0%, rgba(240, 192, 144, 0.55) 35%, rgba(240, 192, 144, 0) 65%),
+    linear-gradient(155deg, #f7ddb6 0%, #f0c090 28%, #dd9a80 52%, #b47c85 76%, #7a5563 100%) !important;
+  background-attachment: fixed !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+/* 顶部横幅 banner：用 bg.jpg 原图 */
 #banner {
   background-image: url("/image/bg.jpg") !important;
   background-size: cover !important;
   background-position: center !important;
 }
-/* 文章区域的白色底板，透明度按需调 */
-#main, .outer {
+/* 标题/导航区去掉白色底板，直接透出 banner */
+#header, #header-outer {
+  background: transparent !important;
+}
+/* 文章区域的白色底板，保持不变 */
+#main {
   background: rgba(255,255,255,0.75) !important;
 }
 </style>
@@ -133,7 +141,7 @@ body {
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxqzo9xm0001n4pf9yhy93oe" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2026/09/26/hello-world/" data-id="cmxqzyi8x00012opfcqwccy4c" data-title="Hello World" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
